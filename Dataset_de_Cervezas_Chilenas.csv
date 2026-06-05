@@ -1,0 +1,178 @@
+Marca,Estilo,IBU,SRM,ABV,Ciudad
+IPA Cuando?,IPA,60,4,5.8,Marchigue "Casa Bermeja"
+Palasé,Golden Ale,30,4,5.2,Marchigue "Casa Bermeja"
+Maya,Red Ale,20,18,5.2,Marchigue "Casa Bermeja"
+Inconsciencia,Imperial Stout,35,38,6.3,Marchigue "Casa Bermeja"
+Black Maya,Stout con Miel,15,40,6.3,Marchigue "Casa Bermeja"
+Berry Good,Golden Ale,15,13,5.2,Marchigue "Casa Bermeja"
+Pa' lacalor,Pilsen,35,5,5.1,Marchigue "Casa Bermeja"
+Intriga!,Weizenbock,40,25,7.3,Marchigue "Casa Bermeja"
+Austral,Stout,36.0,37.9,7.63,Valparaíso
+Quilmes,Stout,57.4,38.3,5.77,Atacama
+Volcanes del Sur,Amber Ale,37.4,18.0,5.2,Patagonia
+Austral,Lager,17.9,4.9,5.47,Santiago
+Kunstmann,IPA,71.6,6.1,6.57,Patagonia
+Volcanes del Sur,Amber Ale,35.0,12.6,5.07,Patagonia
+Volcanes del Sur,Stout,37.0,30.3,7.65,Valdivia
+Quilmes,IPA,48.9,6.6,7.15,Patagonia
+Kunstmann,Stout,34.2,39.5,5.91,Valparaíso
+Kunstmann,Amber Ale,24.7,15.4,5.08,Valdivia
+Escudo,Stout,47.6,37.3,7.66,Atacama
+Quilmes,Lager,11.1,5.8,4.05,Valparaíso
+Escudo,Stout,43.3,32.4,6.09,Santiago
+Volcanes del Sur,Stout,40.8,34.0,5.57,Atacama
+Kunstmann,Lager,14.9,4.6,4.9,Valparaíso
+Cristal,Lager,8.7,2.5,4.85,Valdivia
+Austral,Lager,13.8,5.3,4.35,Atacama
+Kunstmann,Pilsner,14.2,4.0,5.48,Atacama
+Austral,IPA,44.4,13.8,5.76,Patagonia
+Quilmes,Stout,39.7,31.7,5.16,Santiago
+Kunstmann,Amber Ale,34.9,14.8,5.67,Atacama
+Kunstmann,IPA,58.1,8.0,6.73,Atacama
+Escudo,IPA,65.7,6.3,7.5,Patagonia
+Volcanes del Sur,Amber Ale,22.2,17.1,5.17,Valparaíso
+Quilmes,Lager,7.2,2.5,4.94,Patagonia
+Volcanes del Sur,IPA,53.0,15.0,6.56,Atacama
+Quilmes,Amber Ale,28.6,17.9,4.67,Atacama
+Escudo,IPA,58.1,8.1,6.18,Santiago
+Escudo,Amber Ale,34.6,13.1,4.97,Valparaíso
+Austral,Stout,50.6,34.7,5.27,Patagonia
+Escudo,Lager,6.4,5.0,5.22,Valdivia
+Quilmes,IPA,78.3,11.1,6.84,Valdivia
+Volcanes del Sur,Amber Ale,38.8,14.2,5.87,Patagonia
+Quilmes,Lager,9.7,2.4,4.76,Patagonia
+Austral,Pilsner,22.7,2.7,4.83,Valparaíso
+Quilmes,Lager,8.4,3.7,4.84,Patagonia
+Volcanes del Sur,IPA,65.7,6.2,7.36,Atacama
+Austral,Stout,38.2,37.6,7.76,Valdivia
+Austral,Stout,56.1,35.7,6.2,Valdivia
+Kunstmann,Pilsner,21.2,2.4,4.63,Valdivia
+Cristal,Stout,39.3,33.2,7.82,Santiago
+Kunstmann,IPA,46.2,12.8,5.6,Valdivia
+Escudo,Lager,14.9,3.9,4.66,Patagonia
+Quilmes,Stout,33.4,34.3,5.85,Santiago
+Quilmes,IPA,66.7,6.4,6.29,Valparaíso
+Kunstmann,IPA,48.2,14.5,7.03,Valdivia
+Cristal,Stout,33.6,35.0,6.29,Patagonia
+Quilmes,Pilsner,20.6,3.0,5.25,Valparaíso
+Escudo,Stout,55.9,30.4,5.06,Valdivia
+Quilmes,Lager,11.4,3.6,4.96,Patagonia
+Escudo,Stout,30.6,33.2,7.4,Valdivia
+Volcanes del Sur,IPA,76.8,6.8,7.19,Valparaíso
+Quilmes,Pilsner,16.0,2.2,5.31,Valparaíso
+Cristal,Stout,53.4,30.8,6.9,Santiago
+Austral,IPA,76.2,9.1,6.95,Atacama
+Kunstmann,Pilsner,12.2,2.4,4.9,Santiago
+Volcanes del Sur,Lager,12.4,5.0,5.14,Santiago
+Volcanes del Sur,Amber Ale,32.7,16.2,5.8,Atacama
+Escudo,Stout,32.0,34.4,5.91,Santiago
+Kunstmann,Stout,40.6,30.7,6.39,Atacama
+Cristal,Lager,17.5,2.3,5.3,Valdivia
+Quilmes,Lager,12.6,3.9,4.83,Atacama
+Quilmes,Lager,14.8,3.3,4.71,Valparaíso
+Escudo,Pilsner,11.6,3.8,4.52,Valdivia
+Volcanes del Sur,Lager,7.6,3.0,4.66,Atacama
+Quilmes,Amber Ale,32.2,13.6,5.88,Atacama
+Cristal,Amber Ale,33.6,10.5,5.45,Valparaíso
+Cristal,Stout,32.8,36.8,5.85,Valdivia
+Cristal,IPA,43.3,12.0,7.33,Santiago
+Austral,Stout,47.9,39.4,5.93,Valparaíso
+Austral,Amber Ale,33.4,18.3,5.61,Patagonia
+Volcanes del Sur,IPA,66.8,10.6,5.54,Valdivia
+Austral,Stout,40.3,37.7,5.58,Santiago
+Kunstmann,Pilsner,14.4,3.6,4.76,Santiago
+Kunstmann,IPA,66.5,13.9,6.74,Atacama
+Austral,IPA,46.5,13.5,7.04,Valparaíso
+Kunstmann,Pilsner,16.2,3.4,4.36,Valparaíso
+Cristal,Amber Ale,35.0,17.8,4.85,Atacama
+Escudo,Pilsner,23.6,2.4,5.02,Patagonia
+Escudo,IPA,70.8,13.0,6.51,Valparaíso
+Austral,Amber Ale,36.0,11.4,4.88,Santiago
+Quilmes,Amber Ale,38.7,17.1,5.27,Patagonia
+Kunstmann,Lager,16.4,3.1,5.36,Patagonia
+Kunstmann,Pilsner,24.2,2.4,4.68,Valparaíso
+Escudo,Stout,31.6,35.0,5.71,Valdivia
+Austral,Lager,5.4,5.7,5.26,Patagonia
+Austral,Stout,31.1,39.2,6.42,Santiago
+Escudo,Pilsner,19.2,3.8,4.03,Valparaíso
+Quilmes,Pilsner,24.1,3.2,4.63,Santiago
+Cristal,Stout,33.7,32.4,6.92,Santiago
+Kunstmann,IPA,44.4,14.1,6.69,Valparaíso
+Quilmes,Lager,8.6,2.6,4.64,Atacama
+Austral,IPA,62.8,7.7,6.84,Patagonia
+Kunstmann,IPA,78.1,10.9,7.07,Patagonia
+Kunstmann,IPA,55.6,10.2,6.77,Atacama
+Volcanes del Sur,Stout,30.5,37.9,6.03,Patagonia
+Volcanes del Sur,Lager,16.4,2.5,4.53,Atacama
+Volcanes del Sur,Stout,43.9,37.0,6.9,Santiago
+Volcanes del Sur,Pilsner,21.6,2.9,4.44,Valdivia
+Kunstmann,Lager,9.7,3.2,4.6,Santiago
+Cristal,IPA,41.5,11.8,6.07,Valparaíso
+Cristal,Lager,6.9,3.5,5.33,Patagonia
+Cristal,Amber Ale,39.5,15.0,5.25,Valparaíso
+Kunstmann,IPA,69.1,6.7,6.7,Patagonia
+Cristal,Pilsner,14.8,2.2,4.99,Atacama
+Quilmes,Stout,51.5,31.7,6.33,Valparaíso
+Volcanes del Sur,Amber Ale,37.4,13.5,6.0,Valdivia
+Kunstmann,Stout,50.1,34.1,6.54,Valdivia
+Austral,Pilsner,22.7,3.4,4.66,Valdivia
+Austral,Pilsner,21.7,2.7,4.57,Valdivia
+Quilmes,IPA,46.1,10.0,6.24,Valdivia
+Quilmes,Amber Ale,22.8,13.7,4.97,Valdivia
+Kunstmann,Stout,30.8,31.9,6.55,Santiago
+Cristal,IPA,71.0,12.3,5.93,Valdivia
+Volcanes del Sur,IPA,76.7,10.4,5.75,Patagonia
+Austral,Lager,18.5,3.8,4.13,Valparaíso
+Volcanes del Sur,Stout,31.9,35.4,7.67,Patagonia
+Cristal,Pilsner,17.6,2.2,4.3,Santiago
+Escudo,Pilsner,10.4,3.1,4.55,Santiago
+Quilmes,IPA,75.4,6.6,6.3,Santiago
+Escudo,Amber Ale,35.4,18.2,4.61,Atacama
+Escudo,Stout,44.0,35.2,5.39,Valdivia
+Austral,IPA,70.7,7.2,6.51,Atacama
+Quilmes,Lager,7.3,2.7,4.48,Valdivia
+Quilmes,Pilsner,23.4,3.7,4.38,Patagonia
+Austral,IPA,65.0,11.5,5.69,Patagonia
+Quilmes,Pilsner,12.3,3.3,5.08,Atacama
+Quilmes,IPA,41.6,13.8,5.66,Patagonia
+Volcanes del Sur,IPA,48.4,11.1,6.74,Patagonia
+Volcanes del Sur,Lager,13.2,4.6,4.45,Valparaíso
+Cristal,Pilsner,16.8,3.4,4.24,Valparaíso
+Escudo,Amber Ale,24.1,16.1,4.97,Valparaíso
+Escudo,Stout,33.9,33.7,6.68,Patagonia
+Escudo,Stout,33.7,34.5,5.42,Santiago
+Escudo,Lager,18.0,3.7,5.44,Patagonia
+Quilmes,Pilsner,20.8,2.4,4.24,Patagonia
+Escudo,IPA,75.2,10.5,5.68,Valparaíso
+Escudo,Amber Ale,39.3,12.2,5.03,Atacama
+Escudo,Lager,14.0,5.4,5.01,Patagonia
+Kunstmann,Stout,55.4,34.3,7.65,Atacama
+Cristal,Stout,31.4,30.5,6.69,Valparaíso
+Cristal,Stout,32.2,35.0,7.29,Atacama
+Volcanes del Sur,Stout,48.3,31.3,5.29,Atacama
+Quilmes,Stout,58.2,37.5,5.6,Patagonia
+Quilmes,IPA,41.6,6.4,6.93,Valparaíso
+Escudo,Amber Ale,23.0,18.9,4.71,Atacama
+Austral,IPA,55.7,11.5,7.19,Patagonia
+Quilmes,IPA,73.1,10.8,6.92,Patagonia
+Kunstmann,Stout,41.1,36.7,7.94,Valparaíso
+Volcanes del Sur,IPA,74.9,11.7,6.69,Patagonia
+Kross 5,Lager,18.0,6.0,5.0,Santiago
+Kunstmann Torobayo,Amber Ale,30.0,20.0,6.2,Valdivia
+Guayacán IPA,IPA,65.0,15.0,6.5,Concepción
+Cerveza Cumbres Pale Ale,Pale Ale,40.0,12.0,5.2,Santiago
+Stipulus IPA,IPA,60.0,14.0,6.0,Santiago
+Kross 7,Amber Lager,22.0,15.0,7.0,Santiago
+Kunstmann IPA,IPA,65.0,15.0,6.5,Valdivia
+Kunstmann Weizen,Weissbier,15.0,10.0,5.5,Valdivia
+Kunstmann Bock,Bock,35.0,25.0,7.2,Valdivia
+Guayacán Pale Ale,Pale Ale,40.0,12.0,5.5,Concepción
+Guayacán Porter,Porter,35.0,30.0,6.0,Concepción
+Guayacán Amber Ale,Amber Ale,25.0,18.0,5.7,Concepción
+Cumbres IPA,IPA,60.0,14.0,6.5,Santiago
+Cumbres Porter,Porter,35.0,28.0,5.8,Santiago
+Cumbres APA,American Pale Ale,40.0,12.0,5.5,Santiago
+Stipulus Amber,Amber Ale,30.0,18.0,5.8,Santiago
+Stipulus APA,American Pale Ale,35.0,14.0,5.2,Santiago
+Stipulus Hazy IPA,Hazy IPA,50.0,14.0,6.0,Santiago
+
